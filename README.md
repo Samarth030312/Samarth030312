@@ -86,7 +86,7 @@ against a closed form, a conservation law or a second derivation; the number kep
 the impression; and one entry point plus CI, so it runs on someone else's machine too.
 
 **Tools** — MATLAB and Simulink · C/C++ on STM32 and Arduino · ROS 2, MoveIt 2, ros2_control,
-Gazebo · Python · Modelica · Docker · Git and GitHub Actions
+Gazebo · CUDA and HPC (Slurm, Apptainer) · Python · Modelica · Docker · Git and GitHub Actions
 
 **Industrial robotics** *(from the KR3 platform)* — KUKA KR C4 and RSI over UDP, with a
 protocol stack in C and a controller simulator to test it against · ros2_control hardware
