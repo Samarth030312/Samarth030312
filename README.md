@@ -30,7 +30,9 @@ RSI protocol stack in C and its own ros2_control driver.
   poses, ~760 moves driven from the cell PC (in automatic mode behind the cell's guard), every
   one within 0.002°, ~830 000 real-time packets with none missed, fault stops measured on steel.
   The recordings identified a ~31 ms controller dead time; with it the digital twin matches the
-  real arm within 0.007° RMS on sessions not used for the fit.
+  real arm within 0.007° RMS on sessions not used for the fit. The dead-time fit is a CUDA
+  grid-search, cross-checked against a CPU reference to 2e-17 and run with large sweeps on an
+  HPC cluster.
 - **Next** — the same calibration for the physics level, wider motion ranges over RSI,
   gripper selection and integration.
 
